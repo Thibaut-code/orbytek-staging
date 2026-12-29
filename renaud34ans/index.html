@@ -77,7 +77,7 @@ function sidebar(){
 }
 const hints=[
 'Additionne les poids des interrupteurs activés. Tu as besoin de 34. Les six interrupteurs représentent, de gauche à droite, les puissances de 2 de 32 à 1.',
-'Le quai de Poudlard est une fraction familière. Le Pokédex de Kanto se termine avec Mew. Pense aux miles par heure affichés dans la DeLorean. Un octet contient huit bits.',
+'Le quai de Poudlard est une fraction familière. Le Pokédex de Kanto se termine avec Mew. Tropico se situe dans la même région que Cuba et la Jamaïque. Un octet contient huit bits.',
 'Pour chaque bien, additionne le prix d’achat, les travaux et les frais, puis soustrais la remise. Compare ensuite les deux totaux les plus bas.',
 'Le premier train belge a circulé quelques années après l’indépendance. L’Atomium précède de peu les premiers pas sur la Lune.',
 'Commence par la dernière transmission : elle élimine quatre chiffres. Les autres transmissions permettent ensuite de déterminer les chiffres restants et leur position.',
@@ -100,7 +100,7 @@ function univers(){
   let q=[
   ['Harry Potter','Quel nombre entier figure sur le quai du Poudlard Express, avant la fraction ?',['7','8','9','10'],'9'],
   ['Pokémon','Combien de Pokémon comptait le Pokédex de première génération, Mew compris ?',['150','151','152','251'],'151'],
-  ['Retour vers le futur','À combien de miles par heure la DeLorean voyage-t-elle dans le temps  ?',['66','77','88','99'],'88'],
+  ['Tropico','Dans Tropico, dans quelle région du monde se trouve l’île que tu diriges ?',['Les Caraïbes','La Méditerranée','Le Pacifique','L’océan Indien'],'Les Caraïbes'],
   ['Jeux vidéo & informatique','Combien de valeurs distinctes peut représenter un octet ?',['8','128','255','256'],'256']
   ];
   wrap(head(1,'Les archives des univers','Quatre fichiers ont été chiffrés à l’aide de références que seul un véritable geek saura reconnaître. Renseigne les quatre valeurs.')+'<div class="quiz-grid">'+q.map((x,i)=>'<div class="quiz-card"><div class="quiz-type">'+x[0]+'</div><label for="q'+i+'">'+x[1]+'</label><select id="q'+i+'"><option value="">Choisir une valeur</option>'+x[2].map(a=>'<option>'+a+'</option>').join('')+'</select></div>').join('')+'</div>'+controls());
